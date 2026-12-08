@@ -20,6 +20,13 @@ Half were read between 146 and 171, nine in ten between 132 and 185.
 
 Words differ in length between languages, so compare each language with itself.
 
+## Free tools built on this dataset
+
+- **[Video Script Timer & Speech Length Calculator](https://yapcam.cc/script-timer)** - convert word counts to exact minutes at your own pace
+- **[Free Online Voice-Following Teleprompter](https://yapcam.cc/teleprompter)** - paste your script and read hands-free in Chrome, Edge, or Safari
+- **[Free Video Script Templates](https://yapcam.cc/script-templates)** - editable scripts with live speaking clocks and printable PDF
+- **[iPhone Teleprompter Apps Compared](https://yapcam.cc/compare)** - side-by-side comparison of voice-following apps, pricing, and privacy
+
 ## Files
 
 - `reading-aloud-pace.csv`: one row per recording: LibriVox id, title, language, Project Gutenberg id, chapter files,
