@@ -48,3 +48,13 @@ Limits: a text can hold a preface, notes or an index the reader skipped, so pace
 The data is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit
 "YapCam reading-aloud pace study" and link to https://yapcam.cc/reading-aloud-pace. LibriVox recordings and the Project Gutenberg texts measured are in the
 public domain in the USA.
+
+## Related creator tools & open datasets
+
+- [Free voice-following web teleprompter](https://yapcam.cc/teleprompter)
+- [Short-form 60s hook & pacing script timer](https://yapcam.cc/short-form-script-timer)
+- [Sponsor ad-read & podcast intro timer](https://yapcam.cc/ad-read-timer)
+- [Camera eye-line & reading-distance calculator](https://yapcam.cc/eye-line-calculator)
+- [SRT & transcript to teleprompter converter](https://yapcam.cc/srt-teleprompter)
+- [56 spoken video script templates (CC BY 4.0)](https://github.com/founden-bot/video-script-templates)
+- [Public Remote MCP Server](https://yapcam.cc/assistants) (`https://yapcam.cc/api/mcp`)
