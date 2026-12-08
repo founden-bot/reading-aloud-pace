@@ -1,0 +1,43 @@
+# Reading-aloud pace: words per minute from 391 LibriVox audiobooks
+
+How fast do people read a text aloud? This dataset measures it from public-domain audiobooks: for each solo
+[LibriVox](https://librivox.org) recording of a [Project Gutenberg](https://www.gutenberg.org) text, the words in the text divided by the minutes
+of the recording.
+
+Full write-up, charts and what it means for a script: **[How fast do people read aloud?](https://yapcam.cc/reading-aloud-pace)**
+
+## Results (measured 8 December 2026)
+
+In English, the median audiobook was read at **157 words per minute** (282 audiobooks, 221 readers).
+Half were read between 146 and 171, nine in ten between 132 and 185.
+
+| Language | Audiobooks | Readers | Median wpm | Middle half |
+| --- | --- | --- | --- | --- |
+| English | 282 | 221 | 157 | 146 to 171 |
+| German | 39 | 22 | 136 | 124 to 148 |
+| Spanish | 25 | 13 | 146 | 135 to 157 |
+| French | 22 | 16 | 151 | 138 to 163 |
+
+Words differ in length between languages, so compare each language with itself.
+
+## Files
+
+- `reading-aloud-pace.csv`: one row per recording: LibriVox id, title, language, Project Gutenberg id, chapter files,
+  recording seconds, minutes read, words, words per minute.
+
+## Method
+
+1. The whole LibriVox catalog (22,551 recordings) from its public API.
+2. Kept: complete recordings by one reader, at least 30 minutes, of a prose text on Project Gutenberg (no poetry, plays or collections).
+3. A random sample of 423, at most two per reader in English and three in other languages.
+4. Words: every word between the Project Gutenberg start and end marks. Minutes: recording length less 18 seconds per
+   chapter file for LibriVox's spoken introduction and closing line.
+5. Set aside 32: texts the mirror lacked, and paces outside 90 to 250 words a minute (the recording and the text do not match).
+
+Limits: a text can hold a preface, notes or an index the reader skipped, so paces lean slightly fast.
+
+## License
+
+The data is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit
+"YapCam reading-aloud pace study" and link to https://yapcam.cc/reading-aloud-pace. LibriVox recordings and the Project Gutenberg texts measured are in the
+public domain in the USA.
