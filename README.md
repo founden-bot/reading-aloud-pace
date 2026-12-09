@@ -61,3 +61,9 @@ public domain in the USA.
 - [Interactive Script Timer & Live Teleprompter Pacing Tool (110 to 180 WPM)](https://yapcam.cc/tools/script-timer)
 - [15 Creator Script & Teleprompter Setup Hubs](https://yapcam.cc/scripts)
 - Localized App Store Hubs: [Español](https://yapcam.cc/es) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr)
+
+## More Free YapCam Creator Tools & Switcher Guides
+
+- [Zero-Upload Browser Script Timer & Local Cue-Card Previewer (110 to 180 WPM)](https://yapcam.cc/tools/script-timer)
+- [10 Teleprompter Switcher Guides (BIGVU, Captions, PromptSmart Pro, CapCut, Descript, Elgato & more)](https://yapcam.cc/vs)
+- [15 Creator Script Templates & Camera Setup Hubs](https://yapcam.cc/scripts)
