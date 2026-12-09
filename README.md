@@ -58,3 +58,6 @@ public domain in the USA.
 - [SRT & transcript to teleprompter converter](https://yapcam.cc/srt-teleprompter)
 - [56 spoken video script templates (CC BY 4.0)](https://github.com/founden-bot/video-script-templates)
 - [Public Remote MCP Server](https://yapcam.cc/assistants) (`https://yapcam.cc/api/mcp`)
+- [Interactive Script Timer & Live Teleprompter Pacing Tool (110 to 180 WPM)](https://yapcam.cc/tools/script-timer)
+- [15 Creator Script & Teleprompter Setup Hubs](https://yapcam.cc/scripts)
+- Localized App Store Hubs: [Español](https://yapcam.cc/es) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr)
