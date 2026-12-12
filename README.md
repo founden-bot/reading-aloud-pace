@@ -67,3 +67,9 @@ public domain in the USA.
 - [Zero-Upload Browser Script Timer & Local Cue-Card Previewer (110 to 180 WPM)](https://yapcam.cc/tools/script-timer)
 - [10 Teleprompter Switcher Guides (BIGVU, Captions, PromptSmart Pro, CapCut, Descript, Elgato & more)](https://yapcam.cc/vs)
 - [15 Creator Script Templates & Camera Setup Hubs](https://yapcam.cc/scripts)
+
+
+## Downloadable Benchmark Deck & Creator Pack (CC BY 4.0)
+
+- [10-Slide Reading-Aloud Pace & Eye-Contact Benchmark Deck (PDF)](https://github.com/founden-bot/reading-aloud-pace/releases/download/v2026.12/yapcam-reading-aloud-pace-and-eye-contact-benchmark-2026.pdf)
+- [OBS Teleprompter Dock + 56 Video Script Templates Bundle (ZIP)](https://github.com/founden-bot/reading-aloud-pace/releases/download/v2026.12/yapcam-obs-teleprompter-and-script-pack.zip)
