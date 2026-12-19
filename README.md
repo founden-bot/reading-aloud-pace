@@ -95,3 +95,9 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 | **PromptSmart Pro** | VoiceTrack (English) | No free iOS download | $29.99 upfront / Pro subscriptions | [YapCam vs PromptSmart](https://yapcam.cc/vs/promptsmart-pro) |
 | **Teleprompter.com** | VoiceGlide | Account required | $4.99/wk or $59.99 to $89.99/yr | [YapCam vs Teleprompter.com](https://yapcam.cc/vs/teleprompter-com) |
 | **BIGVU** | Fixed speed (studio suite) | Account + watermarks | From $24.99/mo ($89.99 to $139.99/yr) | [Best for YouTube & Courses 2027](https://yapcam.cc/vs/best-teleprompter-for-youtube-and-courses-2027) |
+## 2027 Applied Creator Guides Using This Dataset
+
+- [January 2027 7 Days, 7 Videos Challenge & Creator Hub](https://yapcam.cc/new-year-video-scripts) (calibrated to the 157 WPM English median)
+- [Best Teleprompter for YouTube & Online Courses (2027)](https://yapcam.cc/vs/best-teleprompter-for-youtube-and-courses-2027) · [DEV Community Guide](https://dev.to/yapcam/how-to-record-online-course-videos-with-natural-eye-contact-in-2027-slides-obs-ipad-glass-rigs-3f10)
+- [Best Free Teleprompter for YouTube Shorts, Reels & TikTok (2027)](https://yapcam.cc/vs/best-free-teleprompter-for-shorts-reels-tiktok-2027)
+- [Offline Single-File MIT OBS Studio Teleprompter Dock](https://github.com/founden-bot/obs-teleprompter-dock)
