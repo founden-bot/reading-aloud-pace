@@ -108,3 +108,17 @@ Updated December 2026 for 2027 YouTube creators, speakers, founders, and online 
 - [YapCam for Elgato Stream Deck](https://yapcam.cc/stream-deck) (hardware button controls for play, pause, pace, and mirror mode)
 - [Free Floating Teleprompter for Zoom, Meet & OBS](https://yapcam.cc/floating-teleprompter)
 - App Store localized hubs (iPhone, iPad & Apple Silicon Mac): [English](https://yapcam.cc/) · [Español](https://yapcam.cc/es) · [Português](https://yapcam.cc/pt) · [Français](https://yapcam.cc/fr) · [Italiano](https://yapcam.cc/it) · [Nederlands](https://yapcam.cc/nl) · [Deutsch](https://yapcam.cc/de) · [日本語](https://yapcam.cc/ja) · [Tiếng Việt](https://yapcam.cc/vi) · [Bahasa Indonesia](https://yapcam.cc/id) · [한국어](https://yapcam.cc/ko) · [Türkçe](https://yapcam.cc/tr)
+
+## 2027 Multilingual Talking-Head Video Script Packs (6 Languages)
+
+Ready-to-read spoken scripts for YouTube, LinkedIn, online courses, real estate, and B2B sales video in six languages (free CC BY 4.0, printable PDF + editable Word + 1-click browser voice teleprompter):
+
+- **English (56 scripts):** [yapcam.cc/script-templates](https://yapcam.cc/script-templates) · [PDF](https://yapcam.cc/downloads/video-script-templates.pdf)
+- **Español (11 scripts):** [yapcam.cc/teleprompter/es/guiones](https://yapcam.cc/teleprompter/es/guiones) · [PDF](https://yapcam.cc/downloads/guiones-yapcam.pdf) · [Word](https://yapcam.cc/downloads/guiones-yapcam.docx)
+- **Deutsch (11 scripts):** [yapcam.cc/teleprompter/de/skripte](https://yapcam.cc/teleprompter/de/skripte) · [PDF](https://yapcam.cc/downloads/skripte-yapcam.pdf) · [Word](https://yapcam.cc/downloads/skripte-yapcam.docx)
+- **Français (11 scripts):** [yapcam.cc/teleprompter/fr/scripts-video](https://yapcam.cc/teleprompter/fr/scripts-video) · [PDF](https://yapcam.cc/downloads/scripts-video-yapcam.pdf) · [Word](https://yapcam.cc/downloads/scripts-video-yapcam.docx)
+- **Português (11 scripts):** [yapcam.cc/teleprompter/pt/roteiros](https://yapcam.cc/teleprompter/pt/roteiros) · [PDF](https://yapcam.cc/downloads/roteiros-yapcam.pdf) · [Word](https://yapcam.cc/downloads/roteiros-yapcam.docx)
+- **日本語 (11 scripts):** [yapcam.cc/teleprompter/ja/daihon](https://yapcam.cc/teleprompter/ja/daihon) · [PDF](https://yapcam.cc/downloads/daihon-yapcam.pdf) · [Word](https://yapcam.cc/downloads/daihon-yapcam.docx)
+- **Open Dataset (v2027.5):** [founden-bot/video-script-templates](https://github.com/founden-bot/video-script-templates/releases/tag/v2027.5)
+
+**January 2027 Creator Offers (through Jan 31, 2027):** iPhone/iPad/Apple Silicon Mac App Store codes [JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=JAN2027) (2 weeks free Monthly) and [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6760454354&code=START2027) (1 month free Yearly); Web Pro Desktop 25% off auto-applied (**START2027**) + 7-day free trial at [yapcam.cc/pricing](https://yapcam.cc/pricing).
