@@ -122,3 +122,11 @@ Ready-to-read spoken scripts for YouTube, LinkedIn, online courses, real estate,
 - **Open Dataset (v2027.5):** [founden-bot/video-script-templates](https://github.com/founden-bot/video-script-templates/releases/tag/v2027.5)
 
 **January 2027 Creator Offers (through Jan 31, 2027):** iPhone/iPad/Apple Silicon Mac App Store codes [JAN2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=JAN2027) (2 weeks free Monthly) and [START2027](https://apps.apple.com/redeem?ctx=offercodes&id=6809358324&code=START2027) (1 month free Yearly); Web Pro Desktop 25% off auto-applied (**START2027**) + 7-day free trial at [yapcam.cc/pricing](https://yapcam.cc/pricing).
+
+## 2027 Multilingual Course & B2B Sales Speaking-Pace Reference (EN / DE / JA / ES)
+
+See [`data/multilingual-course-sales-pace-2027.csv`](data/multilingual-course-sales-pace-2027.csv) for recommended speaking-pace ranges and 5-minute course module / 90-second sales Loom word counts across English, German, Japanese, and Spanish, paired with zero-install browser workflows:
+
+- **Online Course Instructors & Faculty:** [yapcam.cc/education](https://yapcam.cc/education?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027) and [Slide Notes to Teleprompter](https://yapcam.cc/slide-notes-teleprompter?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027)
+- **B2B Sales & Executive Video Teams:** [yapcam.cc/teams](https://yapcam.cc/teams?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027) and [Send-a-Script](https://yapcam.cc/send-script?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027)
+- **Localized Teleprompter Hubs:** [Deutsch (yapcam.cc/de)](https://yapcam.cc/de?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027) | [日本語 (yapcam.cc/ja)](https://yapcam.cc/ja?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027) | [Español (yapcam.cc/es)](https://yapcam.cc/es?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027)
