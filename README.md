@@ -125,7 +125,7 @@ Ready-to-read spoken scripts for YouTube, LinkedIn, online courses, real estate,
 
 ## 2027 Multilingual Course & B2B Sales Speaking-Pace Reference (EN / DE / JA / ES)
 
-See [`data/multilingual-course-sales-pace-2027.csv`](data/multilingual-course-sales-pace-2027.csv) for recommended speaking-pace ranges and 5-minute course module / 90-second sales Loom word counts across English, German, Japanese, and Spanish, paired with zero-install browser workflows:
+See [`data/multilingual-course-sales-pace-2027.csv`](data/multilingual-course-sales-pace-2027.csv) for worked-example speaking rates and 5-minute / 90-second script lengths (in words for English, German, and Spanish, and in characters for Japanese), paired with zero-install browser workflows:
 
 - **Online Course Instructors & Faculty:** [yapcam.cc/education](https://yapcam.cc/education?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027) and [Slide Notes to Teleprompter](https://yapcam.cc/slide-notes-teleprompter?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027)
 - **B2B Sales & Executive Video Teams:** [yapcam.cc/teams](https://yapcam.cc/teams?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027) and [Send-a-Script](https://yapcam.cc/send-script?utm_source=github&utm_medium=readme&utm_campaign=reading_aloud_pace_2027)
