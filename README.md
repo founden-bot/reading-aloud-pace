@@ -6,6 +6,14 @@ of the recording.
 
 Full write-up, charts and what it means for a script: **[How fast do people read aloud?](https://yapcam.cc/reading-aloud-pace)**
 
+## Will my voiceover fit the cut?
+
+A 30-second shot leaves 26 seconds to speak if the viewer needs four seconds to see what changed. At the English median that fits 68 whole words. A speaker who reads 48 words in 22 seconds has room for 56. Try the calculation with your own rehearsal.
+
+[Read the worked example](voiceover-timing.ipynb) or [change the timing in Google Colab](https://colab.research.google.com/github/founden-bot/reading-aloud-pace/blob/main/voiceover-timing.ipynb). The exercise keeps recordings of the same text together when testing a prediction. You can also [use the data on Kaggle](https://www.kaggle.com/datasets/yapcam/reading-pace-in-391-solo-audiobooks).
+
+[Time a practice read in your browser](https://yapcam.cc/teleprompter?mode=record&utm_source=github&utm_medium=study&utm_campaign=jan27_retake&utm_content=stopwatch). Allow extra time for pauses and check the line against the picture.
+
 ## Results (measured 8 December 2026)
 
 In English, the median audiobook was read at **157 words per minute** (282 audiobooks, 221 readers).
