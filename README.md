@@ -154,3 +154,27 @@ Put this pacing data and voice-following engine straight to work without install
 - **Free Voice-Following Browser Teleprompter (instant start, zero install):** https://yapcam.cc/teleprompter?autostart=1&utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator
 - **Zero-Auth Remote MCP (Claude, Perplexity, Gemini, Cursor, ChatGPT: 11 tools, v1.2.0):** `https://yapcam.cc/api/mcp` ([setup guide](https://yapcam.cc/assistants?utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator))
 - **Web Pro & Educator/Team Passes (7-day free trial, no credit card required; `START2027` / `TEAM2027` 25% off):** https://yapcam.cc/pricing?utm_source=github&utm_medium=readme&utm_campaign=jan2027_creator
+
+## Apply These Benchmarks in Claude, Gemini CLI, Perplexity & 37 Live iOS Apps (January 2027)
+
+- **Zero-auth Remote MCP Server (11 tools including WPM script timing & breath-line formatting):** `https://yapcam.cc/api/mcp`
+- **Claude Code / Desktop:** `claude mcp add --transport http yapcam https://yapcam.cc/api/mcp`
+- **Gemini CLI:** `{"mcpServers":{"yapcam":{"httpUrl":"https://yapcam.cc/api/mcp"}}}`
+- **Perplexity Pro / Max:** Settings -> Connectors -> Custom connector (Remote) -> `https://yapcam.cc/api/mcp`
+- **Interactive MCP & 37-App Hub:** https://founden-bot.github.io/yapcam-mcp-plugin/ · [`/llms.txt`](https://yapcam.cc/llms.txt)
+
+### 37 Live On-Device iOS Creator Apps (32 Shared Under One Pro)
+Record in [YapCam](https://apps.apple.com/app/id6809358324?pt=128679637&ct=gh_pace_jan27&mt=8) (code `START2027` = 1 month free Yearly) and finish clips 100% locally on iPhone/iPad with zero cloud uploads ([yapcam.cc/apps](https://yapcam.cc/apps?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)). 13 newly live January 2027 apps:
+- **Yapscene** (Line learner & scene partner): [App Store](https://apps.apple.com/app/id6853919642?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/self-tape?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yapconv** (Convert video & fix HDR): [App Store](https://apps.apple.com/app/id6854022592?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/mov-to-mp4?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yapvoice** (Record voiceover & narration): [App Store](https://apps.apple.com/app/id6854039894?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/voiceover-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yaptext** (Timed titles, hooks & callouts): [App Store](https://apps.apple.com/app/id6854052754?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/add-text-to-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yaploop** (Repeat, Bounce & Crossfade): [App Store](https://apps.apple.com/app/id6854082633?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/loop-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yapflip** (Mirror, Turn 90° & Straighten): [App Store](https://apps.apple.com/app/id6854103086?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/rotate-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yaplive** (Live Wallpaper & MP4 Converter): [App Store](https://apps.apple.com/app/id6854112553?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/live-photo-to-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yapmute** (Remove Audio & Silence Clips): [App Store](https://apps.apple.com/app/id6854167015?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/mute-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yapfit** (No Crop 9:16, 1:1 & 16:9 Fit): [App Store](https://apps.apple.com/app/id6854178567?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/resize-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yapsplit** (Cut Clips Into Equal Parts): [App Store](https://apps.apple.com/app/id6854219049?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/split-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yappip** (Video Over Video & Reactions): [App Store](https://apps.apple.com/app/id6854221609?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/picture-in-picture-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yapsharp** (Sharpen, Denoise & 4K Upscale): [App Store](https://apps.apple.com/app/id6854305177?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/enhance-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
+- **Yapsub** (Burn SRT & VTT Into Video): [App Store](https://apps.apple.com/app/id6854319950?pt=128679637&ct=gh_pace_jan27&mt=8) · [Guide](https://yapcam.cc/add-subtitles-to-video?utm_source=github&utm_medium=readme&utm_campaign=gh_pace_jan27)
